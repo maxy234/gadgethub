@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>GadgetHub | Premium Tech for African Millennials</title>
+    <!-- Paystack Inline JS v2 -->
+    <script src="https://js.paystack.co/v2/inline.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== INTRO SECTION with HEADER ========== -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <h1>⚡Maxy's GadgetHub</h1>
+            </div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#shop">Shop</a>
+            </nav>
+            <button class="cart-btn" id="cartBtn">
+                🛒 Cart <span id="cartCount" class="cart-count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Intro Section -->
+        <section id="home" class="intro-section">
+            <div class="container intro-container">
+                <div class="intro-content">
+                    <h2>Next-Gen Gadgets <br>For <span class="highlight">African Millennials</span></h2>
+                    <p>Smartwatches, premium earbuds, power banks & more — delivered fast across Africa. Shop the future, today.</p>
+                    <button class="cta-btn" id="shopNowBtn">Shop Now →</button>
+                </div>
+                <div class="intro-image">
+                    <div class="floating-badge">🔥 Free Shipping</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-card">
+                    <h3>🇿🇦🇰🇪🇳🇬 Built for Africa</h3>
+                    <p>GadgetHub is more than a store — we're a movement. We bring high-quality, affordable gadgets to young Africans who demand performance and style. From Lagos to Nairobi, we deliver authenticity, warranty, and 24/7 support.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products / Shop Section (Grid) -->
+        <section id="shop" class="shop-section">
+            <div class="container">
+                <h2 class="section-title">⚡ Trending Gadgets</h2>
+                <div class="products-grid" id="productsGrid">
+                    <!-- Products will be injected via JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">⚡ Maxy's GadgetHub</div>
+            <div class="footer-text">© 2026 — empowering the next generation of African creators.</div>
+            <div class="footer-text">Call Us On: +233 (0) 53 280 2304</div>
+        </div>
+    </footer>
+
+    <!-- ========== SHOPPING CART MODAL ========== -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModalBtn">&times;</span>
+            <h2>🛍️ Your Cart</h2>
+            <div class="cart-items-list" id="cartItemsList">
+                <p class="empty-cart-msg">Your cart is empty. Add some gadgets!</p>
+            </div>
+
+            <!-- User Details Form -->
+            <div class="user-details-section">
+                <h3>Delivery Details</h3>
+                <form id="userForm">
+                    <div class="form-group">
+                        <input type="text" id="fullName" placeholder="Full Name" autocomplete="off">
+                        <small class="error-msg" id="nameError"></small>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Email Address" autocomplete="off">
+                        <small class="error-msg" id="emailError"></small>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder="Phone Number (e.g., 024XXXXXXX)" autocomplete="off">
+                        <small class="error-msg" id="phoneError"></small>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Total Amount Section -->
+            <div class="total-section">
+                <span>Total Amount:</span>
+                <span class="total-price" id="cartTotal">GH₵0.00</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button id="continueShoppingBtn" class="btn-secondary">Continue Shopping</button>
+                <button id="checkoutBtn" class="btn-primary">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== SUMMARY MODAL (after successful payment) ========== -->
+    <div id="summaryModal" class="modal">
+        <div class="modal-content summary-modal">
+            <span class="close-summary" id="closeSummaryBtn">&times;</span>
+            <div class="success-icon">✅</div>
+            <h2>Payment Successful!</h2>
+            <p id="summaryMessage">Thank you for your purchase, <span id="userNameSpan"></span>!</p>
+            <div class="order-summary" id="orderSummaryList">
+                <!-- dynamic order items appear here -->
+            </div>
+            <button id="okSummaryBtn" class="btn-primary ok-btn">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
